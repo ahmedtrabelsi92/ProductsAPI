@@ -1,0 +1,5 @@
+### Tester ProductsAPI via l'API Gateway
+GET http://localhost:5000/products
+
+### Tester OrdersAPI via l'API Gateway
+GET http://localhost:5000/orders
